@@ -1,0 +1,172 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* Navigation */
+header {
+    background: #172554;
+    padding: 20px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+nav h2 {
+    color: white;
+    font-size: 28px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #38bdf8;
+}
+
+/* Common Section Styling */
+section {
+    padding: 65px 10%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 30px;
+    color: #172554;
+    margin-bottom: 20px;
+}
+
+/* Home */
+#home {
+    background: linear-gradient(135deg, #172554, #2563eb);
+    color: white;
+    padding: 120px 10%;
+}
+
+#home h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+#home h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+#home a {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 28px;
+    background: #38bdf8;
+    color: #172554;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+/* About and Education */
+#about, #education {
+    background: white;
+    margin: 20px;
+    border-radius: 12px;
+}
+
+#about p, #education p {
+    max-width: 700px;
+    margin: 10px auto;
+}
+
+/* Skills */
+#skills {
+    background: #e0f2fe;
+}
+
+#skills p {
+    display: inline-block;
+    background: #172554;
+    color: white;
+    padding: 12px 25px;
+    margin: 10px;
+    border-radius: 8px;
+}
+
+/* Projects */
+#projects {
+    background: white;
+    margin: 20px;
+    border-radius: 12px;
+}
+
+#projects p {
+    max-width: 650px;
+    margin: 10px auto;
+}
+
+/* Contact */
+#contact {
+    background: #e0f2fe;
+}
+
+#contact a {
+    color: #1d4ed8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    #home h1 {
+        font-size: 30px;
+    }
+
+    #home h3 {
+        font-size: 18px;
+    }
+
+    section {
+        padding: 45px 6%;
+    }
+}
